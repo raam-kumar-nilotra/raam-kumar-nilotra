@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://main.raamkumar-portfolio.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-nilotra.org-000000?style=flat&logo=cloudflare-pages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://raam.nilotra.org/"><img src="https://img.shields.io/badge/Portfolio-nilotra.org-000000?style=flat&logo=cloudflare-pages&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/raamkumar-nilotra/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20or%20DM-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:raam.kumar@nilotra.org"><img src="https://img.shields.io/badge/Email-raam.kumar%40nilotra.org-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://meetings-na2.hubspot.com/agileraam"><img src="https://img.shields.io/badge/Book-15--min%20intro%20call-FF7A59?style=flat&logo=hubspot&logoColor=white" alt="Intro call"/></a>
@@ -64,7 +64,7 @@ Each project below is written as a product decision, not a feature list: *what w
 
 <sub>**Stack:** Shell · Claude Code hooks/skills · stack-agnostic test/typecheck config</sub>
 
-### 🌐 [raamkumar-portfolio](https://main.raamkumar-portfolio.pages.dev/) — the case-study version of this work
+### 🌐 [raamkumar-portfolio](https://raam.nilotra.org/) — the case-study version of this work
 
 The companion hiring site: the same builds told as full product case studies, plus the on-the-job outcomes below. <sub>**Stack:** TypeScript · React · CSS · Cloudflare Pages</sub>
 
@@ -112,5 +112,5 @@ The thesis: most "AI research tools" today answer *what's similar* (vector searc
   <a href="mailto:raam.kumar@nilotra.org">📧 Email</a> ·
   <a href="https://www.linkedin.com/in/raamkumar-nilotra/">💼 LinkedIn</a> ·
   <a href="https://meetings-na2.hubspot.com/agileraam">📅 15-min intro call</a> ·
-  <a href="https://main.raamkumar-portfolio.pages.dev/">🗂️ Full case studies</a>
+  <a href="https://raam.nilotra.org/">🗂️ Full case studies</a>
 </p>
