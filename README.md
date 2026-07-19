@@ -34,7 +34,7 @@ I try to solve the *right* problem before I solve the problem well. In practice 
 
 Each project below is written as a product decision, not a feature list: *what was broken, how I knew, why I built this and not that, and what it changed.*
 
-### 🔧 [docsync-ai](https://github.com/raam-kumar-nilotra/docsync-ai) — self-healing documentation pipeline
+### 🔧 docsync-ai — self-healing documentation pipeline <sub>(private repo)</sub>
 
 <!-- DEMO GIF: record docsync-ai regenerating docs on a push, save as assets/docsync-demo.gif, then uncomment ↓ -->
 <!-- <p align="center"><img src="assets/docsync-demo.gif" alt="docsync-ai regenerating docs on push" width="80%"/></p> -->
@@ -80,6 +80,16 @@ Four years as Product Owner / Scrum Master in a deep-tech startup-scaleup. The r
 | **4 fragmented systems → 1 signal layer** | Unified HR, project management, code quality, and repo data into a single delivery-signal surface, so prioritization ran on shared truth instead of four stale exports. |
 | **Requirements intake, re-designed** | Built a direct customer intake tool (text/voice) that interrogates an idea into a PRD with acceptance criteria — closing the gap where customer intent degrades before it reaches the roadmap. |
 | **50+ concurrent projects** | Scope of the product and delivery decisions the above tooling supported. |
+
+---
+
+## Long-term direction
+
+Alongside product work, I'm building toward something bigger: an open, evergreen research infrastructure — a system that closes the loop from *reality → evidence → knowledge → research → decision → outcome → learning*, so that reasoning and provenance compound instead of evaporating in someone's chat history.
+
+The thesis: most "AI research tools" today answer *what's similar* (vector search) or *what's related* (a graph). Very few answer *what's true, traceable, and worth remembering* — decisions that carry their evidence and assumptions with them, knowledge that updates instead of rotting, all on open standards (Markdown, Git, structured metadata) instead of vendor lock-in. It's the same instinct behind docsync-ai and claude-loop-engineering above, aimed at a bigger target.
+
+📖 **[rk-product-sense-site](https://github.com/raam-kumar-nilotra/rk-product-sense-site)** — the public build log: articles, teardowns, and research artifacts, published as the system gets built, each one evidence-backed and traceable to its sources.
 
 ---
 
